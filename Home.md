@@ -28,7 +28,6 @@ This is a cost effective, easy solution for modern educational institution, as R
 ###Attendnce History
 ![RBAC flow](attendance_history.jpeg)
 
-## 5. Usage
 
 ## 5. Usage
 
