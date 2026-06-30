@@ -21,7 +21,6 @@ This is a cost effective, easy solution for modern educational institution, as R
 ** Project flow and screen flow
 ![RBAC flow](project_flow.jpeg)
 
-## 5. Usage
 
 ## 5. Usage
 
