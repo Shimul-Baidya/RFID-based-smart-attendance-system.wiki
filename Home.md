@@ -21,5 +21,12 @@ This is a cost effective, easy solution for modern educational institution, as R
 ** Project flow and screen flow
 ![RBAC flow](project_flow.jpeg)
 
+## User Interface
+###Attendnce Analytics
+![RBAC flow](attendance_analytics.jpeg)
+
+###Attendnce History
+![RBAC flow](attendance_history.jpeg)
+
 ## Usage
 im gonna write usage of this project here
