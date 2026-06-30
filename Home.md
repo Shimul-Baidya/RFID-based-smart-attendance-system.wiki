@@ -17,3 +17,6 @@ The RFID based smart attendance system aims to mitigate a critical inconvenience
 Our RFID based attendance system provides a way for the students to punch their student id card in an RFID scanner machine which will be installed in the entrance of the class, and their attendance will be recorded automatically. This will save a lot of time and make space for effective teaching for the teacher. And we are also in the process of devising a system to import attendance from the previous class in the day and manually correct only the ones applicable, thus not requiring to repeat the process in every single class, saving even more time.
 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
+
+** Project flow and screen flow
+![RBAC flow](project_flow.jpeg)
