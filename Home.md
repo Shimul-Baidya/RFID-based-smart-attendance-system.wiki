@@ -19,17 +19,21 @@ Our RFID based attendance system provides a way for the students to punch their 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
 
 ## Project flow and screen flow
+
 ![RBAC flow](project_flow.jpeg)
 
 ## User Interface
 
 ### Manual Attendance Correction And Comments
+
 ![Correction and Comments](UI_Attendance_Correction_And_Comments.jpeg)
 
 ### Attendnce Analytics
+
 ![Analytics](attendance_analytics.jpeg)
 
 ### Attendnce History
+
 ![History](attendance_history.jpeg)
 
 
@@ -44,3 +48,23 @@ If a student cannot scan their card due to being late, forgetting the card, or f
 Students can check their attendance history, percentage, and notifications. Teachers can manage attendance, review requests, edit records, and generate reports. Administrators manage users, system data, old records, and overall reports.
 
 Overall, the system reduces manual work, prevents attendance errors, and makes the attendance process more transparent.
+
+## 6. Assets Required
+
+### Visual Assets (Images & Icons)
+
+1. University/System Logo
+2. Student, Teacher, and Admin Icons
+3. Default User Avatar
+4. RFID Reader Image
+5. RFID Student ID Card Image
+6. RFID Card Scan Animation
+7. Present, Absent, Late, and Excused Status Icons
+8. Dashboard, Reports, Notifications, Settings, and Search Icons
+9.Success, Warning, and Error Icons
+
+### Audio Assets
+
+1. Success beep (successful RFID scan)
+2. Error beep (invalid or duplicate scan)
+3. Notification sound (manual attendance correction request)
