@@ -22,6 +22,10 @@ This is a cost effective, easy solution for modern educational institution, as R
 ![RBAC flow](project_flow.jpeg)
 
 ## User Interface
+
+### Manual Attendance Correction And Comments
+![Correction and Comments](UI_Attendance_Correction_And_Comments.jpeg)
+
 ### Attendnce Analytics
 ![Analytics](attendance_analytics.jpeg)
 
