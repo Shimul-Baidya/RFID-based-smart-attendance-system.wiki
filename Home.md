@@ -20,3 +20,6 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 ** Project flow and screen flow
 ![RBAC flow](project_flow.jpeg)
+
+## Usage
+im gonna write usage of this project here
