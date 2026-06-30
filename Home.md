@@ -21,5 +21,16 @@ This is a cost effective, easy solution for modern educational institution, as R
 ** Project flow and screen flow
 ![RBAC flow](project_flow.jpeg)
 
-## Usage
-im gonna write usage of this project here
+## 5. Usage
+
+## 5. Usage
+
+The RFID Attendance Management System helps teachers and students complete attendance faster and more accurately.
+
+At the start of class, the teacher creates an attendance session and sets a time limit. Students tap their university RFID cards on the classroom scanner, and the system records their attendance automatically. After a successful scan, students receive a confirmation email.
+
+If a student cannot scan their card due to being late, forgetting the card, or facing a technical problem, they can submit a request through the comment section. The teacher can review the request and update the record if needed.
+
+Students can check their attendance history, percentage, and notifications. Teachers can manage attendance, review requests, edit records, and generate reports. Administrators manage users, system data, old records, and overall reports.
+
+Overall, the system reduces manual work, prevents attendance errors, and makes the attendance process more transparent.
