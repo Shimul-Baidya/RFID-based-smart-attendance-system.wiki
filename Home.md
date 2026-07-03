@@ -28,7 +28,7 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 This section shows the notification user interface designed for the RFID-based smart attendance system.
 
-![Notification User Interface](images/Notification_UI.jpeg)
+![Notification User Interface](Images/Notification_UI.jpeg)
 
 ### Manual Attendance Correction And Comments
 
