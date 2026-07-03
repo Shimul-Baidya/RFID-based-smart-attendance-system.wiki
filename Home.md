@@ -30,6 +30,12 @@ This section shows the notification user interface designed for the RFID-based s
 
 ![Notification User Interface](Images/Notification_UI.jpeg)
 
+## Attendance Closed User Interface
+
+This section shows the attendance closed user interface of the RFID-based smart attendance system. 
+
+![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpeg)
+
 ### Manual Attendance Correction And Comments
 
 ![Correction and Comments](UI_Attendance_Correction_And_Comments.jpeg)
