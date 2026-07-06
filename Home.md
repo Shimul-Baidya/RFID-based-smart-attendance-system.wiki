@@ -1,15 +1,28 @@
 # Welcome to the RFID-based-smart-attendance-system wiki!
 
-## Team Name: Team_Zero_Six
-Batch 51, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
+This wiki contains the project documentation for  our <b> RFID-based-smart-attendance-system </b> project.
 
-## Team Members:
-1. Md. Ahad Siddiki (MAS) - 371
-2. Shimul Baidya (SB) - 359
-3. Arpita Roy (AR) - 406
-4. Zakia Binta Syeed (ZBS) - 402
-5. Jemima Rahman Appi (JRA) - 389
-6. Joyoshree Saha (JS) - 388
+## Team Information
+
+### Team Name: Team_Zero_Six
+
+51 Batch 
+Department of Computer Science & Engineering
+Jahangirnagar University, Bangladesh
+
+### Team Members
+
+| Roll | Name |
+|---|---|
+| 359 | Shimul Baidya (SB) |
+| 371 | Md. Ahad Siddiki (MAS) |
+| 388 | Joyoshree Saha (JS) |
+| 389 | Jemima Rahman Appi (JRA) |
+| 402 | Zakia Binta Syeed (ZBS) |
+| 406 | Arpita Roy (AR) |
+
+
+
 
 ## Overview of the Project:
 The RFID based smart attendance system aims to mitigate a critical inconvenience in regular educational institution's day-to-day operations. The legacy attendance taking system of most schools, colleges and other institution is to call the name/roll of the students one at a time and manually record attendance. This process has to be done repeatitively in every class, which takes about 5-7 minutes which is 10-14% of a standard 50 minutes class time.
@@ -87,28 +100,4 @@ If a student cannot scan their card due to being late, forgetting the card, or f
 
 Students can check their attendance history, percentage, and notifications. Teachers can manage attendance, review requests, edit records, and generate reports. Administrators manage users, system data, old records, and overall reports.
 
-Overall, the system reduces manual work, prevents attendance errors, and makes the attendance process more transparent.
-
-## 6. Assets Required
-
-### Visual Assets (Images & Icons)
-
-1. University/System Logo
-2. Student, Teacher, and Admin Icons
-3. Default User Avatar
-4. RFID Reader Image
-5. RFID Student ID Card Image
-6. RFID Card Scan Animation
-7. Present, Absent, Late, and Excused Status Icons
-8. Dashboard, Reports, Notifications, Settings, and Search Icons
-9. Success, Warning, and Error Icons
-10. User profile icon
-11. Login button icon
-12. Password visibility icon
-13. Log table icon
-
-### Audio Assets
-
-1. Success beep (successful RFID scan)
-2. Error beep (invalid or duplicate scan)
-3. Notification sound (manual attendance correction request)
+Overall, the system reduces manual work, prevents attendance errors, and makes the attendance process more transparent. 
