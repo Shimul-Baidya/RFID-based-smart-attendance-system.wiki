@@ -28,6 +28,10 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 ![RBAC flow](project_flow.jpeg)
 
+### System log flow
+
+![System log flow](/Images/shimul/system_log_flow.png)
+
 ## User Interface
 
 ### Login
