@@ -65,6 +65,13 @@ This section shows the attendance closed user interface of the RFID-based smart 
 
 ![History](attendance_history.jpeg)
 
+### System Log (for Super Admin and Teachers)
+
+#### System log dashboard
+![system log dashboard](Images/shimul/system_log_dashboard.png)
+
+#### System log example
+![system log example](Images/shimul/system_log.png.png)
 
 ## 5. Usage
 
