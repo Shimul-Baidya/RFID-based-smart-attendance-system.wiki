@@ -1,14 +1,14 @@
 # Welcome to the RFID-based-smart-attendance-system wiki!
 
-This wiki contains the project documentation for  our <b> RFID-based-smart-attendance-system </b> project.
+This wiki contains the project documentation for our **RFID-based-smart-attendance-system** project.
 
 ## Team Information
 
 ### Team Name: Team_Zero_Six
 
-51 Batch 
-Department of Computer Science & Engineering
-Jahangirnagar University, Bangladesh
+*51 Batch*  
+*Department of Computer Science & Engineering*  
+*Jahangirnagar University, Bangladesh*
 
 ### Team Members
 
