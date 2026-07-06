@@ -71,7 +71,7 @@ This section shows the attendance closed user interface of the RFID-based smart 
 ![system log dashboard](Images/shimul/system_log_dashboard.png)
 
 #### System log example
-![system log example](Images/shimul/system_log.png.png)
+![system log example](Images/shimul/system_log.png)
 
 ## 5. Usage
 
