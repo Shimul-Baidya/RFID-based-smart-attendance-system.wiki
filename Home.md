@@ -73,7 +73,11 @@ Overall, the system reduces manual work, prevents attendance errors, and makes t
 6. RFID Card Scan Animation
 7. Present, Absent, Late, and Excused Status Icons
 8. Dashboard, Reports, Notifications, Settings, and Search Icons
-9.Success, Warning, and Error Icons
+9. Success, Warning, and Error Icons
+10. User profile icon
+11. Login button icon
+12. Password visibility icon
+13. Log table icon
 
 ### Audio Assets
 
