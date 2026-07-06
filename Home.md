@@ -29,16 +29,4 @@ Our RFID based attendance system provides a way for the students to punch their 
 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
 
-## Project flow and screen flow
 
-### Authentication flow
-
-![Authentication flow](Images/shimul/auth_flow.png) 
-
-### RBAC flow
-
-![RBAC flow](project_flow.jpeg)
-
-### System log flow
-
-![System log flow](Images/shimul/system_log_flow.png)
