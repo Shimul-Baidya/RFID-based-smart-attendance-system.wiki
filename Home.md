@@ -29,4 +29,5 @@ Our RFID based attendance system provides a way for the students to punch their 
 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
 
-
+##
+*Maintained by **Team_Zero_Six** , 51 Batch, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh.*
