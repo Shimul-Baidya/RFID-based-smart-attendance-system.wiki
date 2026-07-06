@@ -39,7 +39,9 @@ This section shows the attendance closed user interface of the RFID-based smart 
 
 ### Manual Attendance Correction And Comments
 
-![Correction and Comments](UI_Attendance_Correction_And_Comments.jpg)
+![Correction and Comments](joyoshree/UI_Attendance_Correction_And_Comments.jpeg)
+![Correction and Comments](joyoshree/UI_manual-attendance-correction-1.png)
+![Correction and Comments](joyoshree/Poop_UP_manual-attendance-correction.png)
 
 ### Attendance Analytics
 
