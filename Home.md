@@ -77,6 +77,12 @@ This section shows the attendance closed user interface of the RFID-based smart 
 #### System log example
 ![system log example](Images/shimul/system_log.png)
 
+### RFID Management (Super Admin)
+
+#### Creat Student Profile
+![Creat Student Profile](Images/ahad/studentProfile.png)
+
+
 ## 5. Usage
 
 The RFID Attendance Management System helps teachers and students complete attendance faster and more accurately.
