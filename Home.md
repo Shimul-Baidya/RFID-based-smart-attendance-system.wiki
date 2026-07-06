@@ -30,6 +30,17 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 ## User Interface
 
+### Login
+
+#### Logic Screen
+![login UI](Images/shimul/login_screen.png)
+
+#### Login Failed
+![login failed](Images/shimul/login_failed.png)
+
+#### Forgot Password
+![forgot password](Images/shimul/forgot_pass.png)
+
 ### Notification User Interface
 
 This section shows the notification user interface designed for the RFID-based smart attendance system.
