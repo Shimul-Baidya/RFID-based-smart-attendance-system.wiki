@@ -1,4 +1,5 @@
 # Welcome to the RFID-based-smart-attendance-system wiki!
+## 1. Team and Team Details
 
 ## 1. Team Name: Team_Zero_Six
 Batch 51, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
@@ -18,57 +19,33 @@ Our RFID based attendance system provides a way for the students to punch their 
 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
 
-## 3. Project flow and screen flow
-
-### Authentication flow
-
-![Authentication flow](Images/shimul/auth_flow.png) 
-
-### RBAC flow
+## Project flow and screen flow
 
 ![RBAC flow](project_flow.jpeg)
 
-### System log flow
+## User Interface
 
-![System log flow](Images/shimul/system_log_flow.png)
-
-### RFID assign flow
-![RFID assign flow](Images/ahad/flow_assignRFID.png)
-
-## 4. User Interface
-
-### Login
-
-#### Logic Screen
-![login UI](Images/shimul/login_screen.png)
-
-#### Login Failed
-![login failed](Images/shimul/login_failed.png)
-
-#### Forgot Password
-![forgot password](Images/shimul/forgot_pass.png)
-
-### Notification User Interface
+## Notification User Interface
 
 This section shows the notification user interface designed for the RFID-based smart attendance system.
 
-![Notification User Interface](Images/Notification_UI.jpeg)
+![Notification User Interface](Images/Notification_UI.jpg)
 
 ### Attendance Closed User Interface
 
 This section shows the attendance closed user interface of the RFID-based smart attendance system. 
 
-![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpeg)
+![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpg)
 
 ### Manual Attendance Correction And Comments
 
-![Correction and Comments](UI_Attendance_Correction_And_Comments.jpeg)
+![Correction and Comments](UI_Attendance_Correction_And_Comments.jpg)
 
-### Attendnce Analytics
+### Attendance Analytics
 
 ![Analytics](attendance_analytics.jpeg)
 
-### Attendnce History
+### Attendance History
 
 ![History](attendance_history.jpeg)
 
