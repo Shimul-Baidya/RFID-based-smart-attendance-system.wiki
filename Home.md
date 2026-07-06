@@ -13,7 +13,7 @@ This wiki contains the project documentation for our **RFID-based-smart-attendan
 ### Team Members
 
 | Roll | Name |
-|---|---|
+| --- | --- |
 | 359 | Shimul Baidya (SB) |
 | 371 | Md. Ahad Siddiki (MAS) |
 | 388 | Joyoshree Saha (JS) |
@@ -21,10 +21,8 @@ This wiki contains the project documentation for our **RFID-based-smart-attendan
 | 402 | Zakia Binta Syeed (ZBS) |
 | 406 | Arpita Roy (AR) |
 
-
-
-
 ## Overview of the Project:
+
 The RFID based smart attendance system aims to mitigate a critical inconvenience in regular educational institution's day-to-day operations. The legacy attendance taking system of most schools, colleges and other institution is to call the name/roll of the students one at a time and manually record attendance. This process has to be done repeatitively in every class, which takes about 5-7 minutes which is 10-14% of a standard 50 minutes class time.
 
 Our RFID based attendance system provides a way for the students to punch their student id card in an RFID scanner machine which will be installed in the entrance of the class, and their attendance will be recorded automatically. This will save a lot of time and make space for effective teaching for the teacher. And we are also in the process of devising a system to import attendance from the previous class in the day and manually correct only the ones applicable, thus not requiring to repeat the process in every single class, saving even more time.
@@ -44,49 +42,3 @@ This is a cost effective, easy solution for modern educational institution, as R
 ### System log flow
 
 ![System log flow](Images/shimul/system_log_flow.png)
-
-## User Interface
-
-### Login
-
-#### Logic Screen
-![login UI](Images/shimul/login_screen.png)
-
-#### Login Failed
-![login failed](Images/shimul/login_failed.png)
-
-#### Forgot Password
-![forgot password](Images/shimul/forgot_pass.png)
-
-### Notification User Interface
-
-This section shows the notification user interface designed for the RFID-based smart attendance system.
-
-![Notification User Interface](Images/Notification_UI.jpeg)
-
-### Attendance Closed User Interface
-
-This section shows the attendance closed user interface of the RFID-based smart attendance system. 
-
-![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpeg)
-
-### Manual Attendance Correction And Comments
-
-![Correction and Comments](UI_Attendance_Correction_And_Comments.jpeg)
-
-### Attendnce Analytics
-
-![Analytics](attendance_analytics.jpeg)
-
-### Attendnce History
-
-![History](attendance_history.jpeg)
-
-### System Log (for Super Admin and Teachers)
-
-#### System log dashboard
-![system log dashboard](Images/shimul/system_log_dashboard.png)
-
-#### System log example
-![system log example](Images/shimul/system_log.png)
-
