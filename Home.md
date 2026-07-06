@@ -30,7 +30,7 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 ### System log flow
 
-![System log flow](/Images/shimul/system_log_flow.png)
+![System log flow](Images/shimul/system_log_flow.png)
 
 ## User Interface
 
