@@ -82,6 +82,8 @@ This section shows the attendance closed user interface of the RFID-based smart 
 #### Creat Student Profile
 ![Creat Student Profile](Images/ahad/studentProfile.png)
 
+#### Assign RFID
+![Assign RFID](Images/ahad/assignRFID.png)
 
 ## 5. Usage
 
