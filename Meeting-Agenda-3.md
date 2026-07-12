@@ -1,12 +1,17 @@
-## Date Time and Platform
+## 1. Date Time and Platform
 
 
 
 `07-July-2026` `08:30pm` `Online (Discord)`
 
 
+## 2. Meeting Chair and Note Taker
 
-## Information Updates/Reminders
+Meeting Chair: Zakia Binta Syeed (ZBS)
+Note Taker: Arpita Roy (AR)
+
+
+## 3. Information Updates/Reminders
 
 
 
@@ -18,7 +23,7 @@
 
 
 
-## Decisions Needed
+## 4. Decisions Needed
 
 
 
@@ -42,7 +47,7 @@
 
 
 
-## General Items
+## 5. General Items
 
 
 
