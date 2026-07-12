@@ -2,6 +2,11 @@
 
 `23-June-2026` `08:00pm` `Online (Discord)`
 
+## Meeting Chair and Note Taker
+
+**Chair:** `Md. Ahad Siddiki`  
+**Note Taker:** `Shimul Baidya`
+
 ## Information Updates/Reminders
 
 - The next 6-8 weeks, we are going to work on a project.
