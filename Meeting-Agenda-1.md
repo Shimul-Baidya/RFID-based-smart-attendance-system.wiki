@@ -1,25 +1,25 @@
-## Date Time and Platform
+## 1. Date Time and Platform
 
 `23-June-2026` `08:00pm` `Online (Discord)`
 
-## Meeting Chair and Note Taker
+## 2. Meeting Chair and Note Taker
 
 **Chair:** `Md. Ahad Siddiki`  
 **Note Taker:** `Shimul Baidya`
 
-## Information Updates/Reminders
+## 3. Information Updates/Reminders
 
 - The next 6-8 weeks, we are going to work on a project.
 
 - Everyone should be able to use git, github wiki’s, Trello, Overleaf.
 
-## Decisions Needed
+## 4. Decisions Needed
 
 - Decision about the programming language that the team will use in the project.
 
 - Decision about the frameworks (for implementation purposes) that the team will use in the project.
 
-## General Items
+## 5. General Items
 
 - Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
 
