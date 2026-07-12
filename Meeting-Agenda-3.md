@@ -1,4 +1,4 @@
-\## Date Time and Platform
+## Date Time and Platform
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-\## Information Updates/Reminders
+## Information Updates/Reminders
 
 
 
@@ -18,7 +18,7 @@
 
 
 
-\## Decisions Needed
+## Decisions Needed
 
 
 
@@ -42,7 +42,7 @@
 
 
 
-\## General Items
+## General Items
 
 
 
