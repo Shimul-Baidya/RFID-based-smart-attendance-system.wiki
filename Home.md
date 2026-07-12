@@ -1,10 +1,10 @@
-# Welcome to the RFID-based-smart-attendance-system wiki!
+# Welcome to the RFID-based Smart Attendance System Wiki!
 ## 1. Team and Team Details
 
-## 1. Team Name: Team_Zero_Six
+### 1.1 Team Name: Team_Zero_Six
 Batch 51, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 
-## Team Members:
+### 1.2 Team Members:
 1. Md. Ahad Siddiki (MAS) - 371
 2. Shimul Baidya (SB) - 359
 3. Arpita Roy (AR) - 406
@@ -19,52 +19,52 @@ Our RFID based attendance system provides a way for the students to punch their 
 
 This is a cost effective, easy solution for modern educational institution, as RFID card and reader both are available in affordable prices.
 
-## Project flow and screen flow
+## 3. Project flow and screen flow
 
 ![RBAC flow](project_flow.jpeg)
 
-## User Interface
+## 4. User Interface
 
-## Notification User Interface
+### 4.1 Notification User Interface
 
 This section shows the notification user interface designed for the RFID-based smart attendance system.
 
 ![Notification User Interface](Images/Notification_UI.jpg)
 
-### Attendance Closed User Interface
+### 4.2 Attendance Closed User Interface
 
 This section shows the attendance closed user interface of the RFID-based smart attendance system. 
 
 ![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpg)
 
-### Manual Attendance Correction And Comments
+### 4.3 Manual Attendance Correction And Comments
 
 ![Correction and Comments](joyoshree/UI_Attendance_Correction_And_Comments.jpeg)
 ![Correction and Comments](joyoshree/UI_manual-attendance-correction-1.png)
 ![Correction and Comments](joyoshree/Poop_UP_manual-attendance-correction.png)
 
-### Attendance Analytics
+### 4.4 Attendance Analytics
 
 ![Analytics](attendance_analytics.jpeg)
 
-### Attendance History
+### 4.5 Attendance History
 
 ![History](attendance_history.jpeg)
 
-### System Log (for Super Admin and Teachers)
+### 4.6 System Log (for Super Admin and Teachers)
 
-#### System log dashboard
+#### 4.6.1 System log dashboard
 ![system log dashboard](Images/shimul/system_log_dashboard.png)
 
-#### System log example
+#### 4.6.2 System log example
 ![system log example](Images/shimul/system_log.png)
 
-### RFID Management (Super Admin)
+### 4.7 RFID Management (Super Admin)
 
-#### Creat Student Profile
+#### 4.7.1 Creat Student Profile
 ![Creat Student Profile](Images/ahad/studentProfile.png)
 
-#### Assign RFID
+#### 4.7.2 Assign RFID
 ![Assign RFID](Images/ahad/assignRFID.png)
 
 ## 5. Usage
@@ -81,7 +81,7 @@ Overall, the system reduces manual work, prevents attendance errors, and makes t
 
 ## 6. Assets Required
 
-### Visual Assets (Images & Icons)
+### 6.1 Visual Assets
 
 1. University/System Logo
 2. Student, Teacher, and Admin Icons
@@ -97,7 +97,7 @@ Overall, the system reduces manual work, prevents attendance errors, and makes t
 12. Password visibility icon
 13. Log table icon
 
-### Audio Assets
+### 6.2 Audio Assets
 
 1. Success beep (successful RFID scan)
 2. Error beep (invalid or duplicate scan)
