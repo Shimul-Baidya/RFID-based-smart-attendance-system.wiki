@@ -1,6 +1,6 @@
 # Research on Sphinx Documentation Tool
 
-After looking into Sphinx for our project, I found that it’s a pretty powerful tool, especially if we want our documentation to look professional.
+After looking into Sphinx for our project, I learnt Sphinx is solely built for Python , it's Libraries  and Frameworks. Also I found that it’s a pretty powerful tool, especially if we want our documentation to look professional.
 
 ## The Good Stuff:
 
