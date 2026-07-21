@@ -1,83 +1,232 @@
-Research on Documentation Tool : MkDocs
+# Research on Documentation Tool: MkDocs
 
-What is MkDocs?
-MkDocs is a static site generator which is basically used for creating projects documentation. In simple words, we will write documentation is (.md) file and MKDocs will convert it into a beautiful website.
+## What is MkDocs?
 
-Resources :
-MkDocs Official Documentation : https://www.mkdocs.org/
-Material for MkDocs : https://squidfunk.github.io/mkdocs-material/
+MkDocs is a **static site generator** designed for creating project documentation. It allows developers and teams to write documentation in **Markdown (`.md`)** files, which MkDocs then converts into a modern, responsive, and easy-to-navigate documentation website.
 
-Why MkDocs?
-1.	Documentation  Organized : We can access everything from sidebar and easy to navigate
-2.	Team collaboration : Documentation of each 6 member can be available in git repository. Code and Documentation together in one project
-3.	Version Control : We can track History of documentation. We can revert if any mistake happens
-4.	Professional Look : the default markdown file is README.md, In MkDocs+Material theme : we will see search bar, navigation sidebar, dark mode, mobile friendly ui, syntax highlighting 
-5.	Software Industry Standard : A lot company uses MkDocs for documentation.
+It is widely used in software development because documentation can be maintained alongside source code and version-controlled using Git.
 
+---
 
+# Resources
 
-Pros of MkDocs : 
- 	Easy to learn : uses markdown, which is much simple than HTML or latex. Team members can start writing documentation quickly.
- 	Professional Looking Documentation: With themes like “Material for MkDocs” we get,
-	 Responsive design 
-	  Search functionality 
-	  Navigation sidebar 
-	  Dark/light mode 
-	  Code syntax highlighting 
-	  Tables and diagrams
- 	Documentation as Code: Documentation live alongside our source code in the same git repo.
-           Benefits,
-	Version control 
-	Pull requests for documentation 
-	Easy collaboration 
-	Documentation stays synchronized with the codebase
- 	Great GitHub Integration : Works seamlessly with git. Every Documentation Change is tracked.
- 	Fast Setup : Installing and creating a documentation site takes only few commands. Within minutes we can have a working documentation website.
- 	Excellent Search: User can quicky search for topics instead of browsing many page.  As – 
-	RFID
-	Database
-	Login
-	Attendance Report
+- **MkDocs Official Documentation:** https://www.mkdocs.org/
+- **Material for MkDocs:** https://squidfunk.github.io/mkdocs-material/
 
+---
 
+# Why MkDocs?
 
- 	Supports Extensions : We can easily include
-	Tables
-	Images
-	Mathematical equations
-	Flowcharts
-	UML diagrams
-	Mermaid diagrams
-	Code Blocks with syntax highlighting
-	Notes, Warnings, Tips
+## 1. Organized Documentation
+- Provides a navigation sidebar for easy browsing.
+- Documentation is structured into pages and sections.
+- Users can quickly find topics without opening multiple files.
 
- 	Free and Open Source : Needs no license cost. Large community , plenty of plugins and themes available.
- 	Easy Deployment : We can publish our documentation on : Github pages, Netlify, Vercel, Our own server – making it accessible from anywhere.
- 	Lightweight and easy to maintain
+## 2. Team Collaboration
+- Documentation can be stored in the same Git repository as the project.
+- Every team member can contribute documentation.
+- Code and documentation remain together in one project.
 
+## 3. Version Control
+- Documentation changes are tracked through Git.
+- Previous versions can be restored if mistakes occur.
+- Makes reviewing documentation changes simple through pull requests.
 
+## 4. Professional Look
+Using the **Material for MkDocs** theme provides:
 
+- Search bar
+- Navigation sidebar
+- Dark/Light mode
+- Mobile-friendly responsive UI
+- Code syntax highlighting
+- Modern interface
 
+## 5. Industry Standard
+Many software companies use MkDocs for:
 
+- Project documentation
+- API documentation
+- Developer guides
+- User manuals
+- Internal documentation
 
+---
 
+# Advantages (Pros)
 
+## Easy to Learn
 
+MkDocs uses **Markdown**, which is much easier than HTML or LaTeX.
 
-Cons:
+Benefits:
 
-	Not ideal for academics reports : creates website, not formal report.
-	Limited WYSIWYG : Unlike word or google doc we can edit markdown text. We can’t see the final formatted document while typing. Although live preview is available in editors like VS Code, but it isn’t a full drag-and-drop experience.
-	Customization can be technical : Basic use is easy, but advanced customization may require knowledge of: YAML. HTML, CSS. JavaScript.
-	PDF Export Isn't Its Primary Strength : While PDF export is possible through plugins or browser printing, the results generally aren't as polished as documents created with LaTeX or Word.
+- Easy syntax
+- Beginner-friendly
+- Quick documentation writing
 
+---
 
+## Professional Documentation
 
+With the **Material for MkDocs** theme, documentation includes:
 
+- Responsive design
+- Search functionality
+- Navigation sidebar
+- Dark/Light mode
+- Code syntax highlighting
+- Tables
+- Diagrams
 
+---
 
+## Documentation as Code
 
+Documentation lives together with the project's source code.
 
+Benefits:
 
+- Version control
+- Pull requests for documentation
+- Team collaboration
+- Documentation stays synchronized with the codebase
 
+---
 
+## Great GitHub Integration
+
+MkDocs works seamlessly with Git.
+
+Benefits:
+
+- Track every documentation change
+- Review changes
+- Restore previous versions
+- Easy collaboration
+
+---
+
+## Fast Setup
+
+Creating a documentation website requires only a few commands.
+
+Within minutes, developers can have a fully working documentation site.
+
+---
+
+## Excellent Search
+
+Users can quickly search documentation topics instead of browsing many pages.
+
+Example search topics:
+
+- RFID
+- Database
+- Login
+- Attendance Report
+
+---
+
+## Supports Extensions
+
+MkDocs supports many useful features including:
+
+- Tables
+- Images
+- Mathematical equations
+- Flowcharts
+- UML diagrams
+- Mermaid diagrams
+- Code blocks with syntax highlighting
+- Notes
+- Warnings
+- Tips
+
+---
+
+## Free and Open Source
+
+MkDocs is completely free.
+
+Benefits:
+
+- No license cost
+- Large community support
+- Numerous plugins
+- Multiple themes
+
+---
+
+## Easy Deployment
+
+Documentation can be deployed to:
+
+- GitHub Pages
+- Netlify
+- Vercel
+- Private servers
+
+This makes documentation accessible from anywhere.
+
+---
+
+## Lightweight and Easy to Maintain
+
+MkDocs generates static websites, making them:
+
+- Fast
+- Secure
+- Easy to maintain
+- Low resource usage
+
+---
+
+# Disadvantages (Cons)
+
+## Not Ideal for Academic Reports
+
+MkDocs is designed for websites rather than formal academic reports.
+
+For research papers or thesis writing, tools like Microsoft Word or LaTeX are more suitable.
+
+---
+
+## Limited WYSIWYG Editing
+
+Unlike Microsoft Word or Google Docs:
+
+- You edit Markdown text.
+- You cannot directly see the final formatted document while typing.
+
+Although editors like **Visual Studio Code** provide live preview, it is not a full drag-and-drop editing experience.
+
+---
+
+## Advanced Customization Can Be Technical
+
+Basic usage is straightforward.
+
+However, advanced customization may require knowledge of:
+
+- YAML
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## PDF Export Is Not Its Primary Strength
+
+Although PDF export is possible using plugins or browser printing, the output is generally less polished than documents created using:
+
+- Microsoft Word
+- LaTeX
+
+---
+
+# Conclusion
+
+MkDocs is a lightweight, fast, and developer-friendly documentation tool that transforms Markdown files into professional documentation websites. It is especially suitable for software projects because it integrates seamlessly with Git, supports collaboration, version control, and modern documentation features.
+
+When combined with the **Material for MkDocs** theme, it provides a clean interface, responsive design, search functionality, and a professional appearance. While it is not intended for formal academic reports or advanced document publishing, it is an excellent choice for technical documentation, developer guides, API references, and project documentation.
