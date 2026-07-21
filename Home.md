@@ -29,13 +29,13 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 This section shows the notification user interface designed for the RFID-based smart attendance system.
 
-![Notification User Interface](Images/Notification_UI.jpg)
+![Notification User Interface](Images/zakia/Notification_UI.jpg)
 
 ### 4.2 Attendance Closed User Interface
 
 This section shows the attendance closed user interface of the RFID-based smart attendance system. 
 
-![Attendance Closed User Interface](Images/Attendance_Closed_UI.jpg)
+![Attendance Closed User Interface](Images/zakia/Attendance_Closed_UI.jpg)
 
 ### 4.3 Manual Attendance Correction And Comments
 
