@@ -32,12 +32,16 @@ def divide(a, b):
         b (int): Divisor.
 
     Raises:
-        ZeroDivisionError: If b is zero.
+        ZeroDivisionError:
+            If b is zero.
 
     Returns:
         float: Division result.
     """
-```
+    if b == 0:
+        raise ZeroDivisionError("Division by zero")
+    return a / b
+
 
 ## Learning Resources I Used:
 
