@@ -42,7 +42,7 @@ def divide(a, b):
         raise ZeroDivisionError("Division by zero")
     return a / b
 
-
+```
 ## Learning Resources I Used:
 
 - Official Website: https://www.sphinx-doc.org/
