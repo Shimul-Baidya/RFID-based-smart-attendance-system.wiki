@@ -2,7 +2,7 @@
 
 ## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
 
-![RFID Attendance System – Level 2 DFD (Process 4.0) By JS](DFD/RFID%20Attendance%20System%20–%20Level%202%20DFD%20(Process%204.0)%20By%20JS%20.jpeg)
+![RFID Attendance System – Level 2 DFD (Process 4.0) By JS](DFD/RFID_Attendance_System%20–%20Level_2_DFD_Process4.0_ByJS%20.jpeg)
 
 ## Level 2 DFD Explanation (Process 4.0 -Record and Validate Attendance)
 
