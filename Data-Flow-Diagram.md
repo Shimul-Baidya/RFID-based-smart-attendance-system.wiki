@@ -1,20 +1,26 @@
-## Level 2 Data Flow Diagram
-![RFID Attendance System – Level 2 DFD (Process 4.0) By JS]()
+# Level 2 Data Flow Diagram
 
-## Level 2 DFD Explanation
+## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
+
+![RFID Attendance System – Level 2 DFD (Process 4.0) By JS](DFD/RFID%20Attendance%20System%20–%20Level%202%20DFD%20(Process%204.0)%20By%20JS%20.jpeg)
+
+## Level 2 DFD Explanation (Process 4.0 -Record and Validate Attendance)
 
 **Process 4.0: Record and Validate Attendance** has been divided into six smaller subprocesses.
 
 ### 4.1 Receive RFID Scan
+
 * The RFID reader captures the unique RFID card number when a user taps the card.
 * The UID is forwarded to the attendance system.
 
 ### 4.2 Identify User
+
 * The system searches the **User Database** using the RFID UID.
 * **If found:** The corresponding student or teacher information is retrieved.
 * **If not found:** The attendance request is rejected.
 
 ### 4.3 Validate Schedule and Eligibility
+
 The system checks whether:
 * The user is active.
 * The current time matches the scheduled class.
@@ -23,18 +29,19 @@ The system checks whether:
 > **Note:** If validation fails, attendance is rejected.
 
 ### 4.4 Check Duplicate Attendance
+
 * Before recording attendance, the system verifies whether attendance has already been recorded for the same user during the current class session.
 * **If duplicate exists:** The request is rejected.
 * **If no duplicate:** Processing continues.
 
 ### 4.5 Save Attendance
+
 If all validation steps succeed, the system stores the attendance record in the **Attendance Database**, including:
-* **User ID**
-* **Course ID**
+* **UserID**
+* **CourseID**
 * **Date**
 * **Time**
 * **Attendance Status**
 
 
 The system then sends a success confirmation.
-
