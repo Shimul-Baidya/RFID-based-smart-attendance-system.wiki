@@ -1,4 +1,4 @@
-![alt](url)# Welcome to the RFID-based Smart Attendance System Wiki!
+# Welcome to the RFID-based Smart Attendance System Wiki!
 ## 1. Team and Team Details
 
 ### 1.1 Team Name: Team_Zero_Six
@@ -42,10 +42,6 @@ This section shows the attendance closed user interface of the RFID-based smart 
 ![Correction and Comments](joyoshree/UI_Attendance_Correction_And_Comments.jpeg)
 ![Correction and Comments](joyoshree/UI_manual-attendance-correction-1.png)
 ![Correction and Comments](joyoshree/Poop_UP_manual-attendance-correction.png)
-<img width="1488" height="1070" alt="Poop_UP_manual-attendance-correction" src="https://github.com/user-attachments/assets/8471ef08-22f4-41dc-88f8-fc29e68c15e3" />
-<img width="1508" height="1321" alt="UI_Attendance_Correction_And_Comments" src="https://github.com/user-attachments/assets/2f203a53-5942-49e2-b924-8ef4f604cb9d" />
-<img width="1488" height="1070" alt="UI_manual-attendance-correction-1" src="https://github.com/user-attachments/assets/a6163fd1-3df4-4bde-aa0b-7ca0817a9143" />
-
 
 ### 4.4 Attendance Analytics
 
