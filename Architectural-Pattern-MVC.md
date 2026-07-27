@@ -12,6 +12,13 @@ A student taps their RFID card on the RFID reader before entering the classroom.
    * Saves the attendance record in the database if all validation steps pass.
 3. **Response & View:** Once processing completes, the `AttendanceView` displays either **"Attendance Recorded Successfully"** or an appropriate error message if any validation fails.
 
+## Reason for Selecting MVC Architecture
+- Provides a **clear separation** between data (**Model**), user interface (**View**), and application logic (**Controller**).
+- Makes the system **easier to maintain** and update as new features are added.
+- Allows **parallel development**, enabling different team members to work on the frontend, backend, and database independently.
+- Improves **code reusability** and reduces project complexity.
+- Simplifies **testing and debugging** by keeping components independent.
+- Makes the system more **scalable and flexible** for future enhancements, such as new hardware or additional attendance features.
 ---
 
 ### MVC Component Breakdown
