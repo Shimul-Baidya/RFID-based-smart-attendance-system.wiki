@@ -21,7 +21,8 @@ This is a cost effective, easy solution for modern educational institution, as R
 
 ## 3. Project flow and screen flow
 
-![RBAC flow](project_flow.jpeg)
+<img width="1406" height="1408" alt="Project Flow Diagram" src="https://github.com/user-attachments/assets/c42a3ba8-b41e-47a3-b8d7-80ef931835a2" />
+
 
 ## 4. User Interface
 
