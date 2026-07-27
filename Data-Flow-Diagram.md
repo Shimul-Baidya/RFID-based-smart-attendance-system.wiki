@@ -1,3 +1,9 @@
+# Level 0 Data Flow Diagram
+
+The Level 0 Data Flow Diagram (DFD) illustrates the overall data flow between the RFID-Based Smart Attendance System and its external entities.
+
+![Level 0 Data Flow Diagram](Images/zakia.png)
+
 # Level 2 Data Flow Diagram
 
 ## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
