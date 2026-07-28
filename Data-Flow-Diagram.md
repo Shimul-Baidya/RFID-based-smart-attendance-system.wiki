@@ -4,6 +4,34 @@ The Level 0 Data Flow Diagram (DFD) illustrates the overall data flow between th
 
 <img width="1560" height="1408" alt="dfd_level_0" src="https://github.com/user-attachments/assets/22406139-b169-4c7c-8d16-38430ca90c8a" />
 
+## Overview
+
+- Represents the entire RFID-Based Smart Attendance System as one single process (0.0)
+- Shows the system's boundary and all external entities it interacts with
+- No internal sub-processes are shown that comes in Level 1
+
+## External Entities & Their Data Flows
+
+- **RFID Reader Device**
+  - Sends → Card UID, ID
+  - Receives ← Scan Response, OLED Message
+
+- **Academic Admin & Calendar**
+  - Sends → Calendar Data, Holiday Lists
+
+- **Teacher**
+  - Sends → Class Set up, Manual Edits
+
+- **Student**
+  - Sends → Credentials, Correction Requests, Leave Applications, Profile Edits
+
+- **Administrator**
+  - Sends → User CRUD, Audit Logs, Backup Status
+
+- **External Gateways (Email/SMS/Storage)**
+  - Receives ← Outbound Alerts, DB Backups
+  - Sends → Delivery Status, Acknowledgment
+
 # Level 2 Data Flow Diagram
 
 ## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
