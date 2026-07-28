@@ -1,3 +1,16 @@
+## Description
+
+The **Model-View-Controller (MVC)** is a software architectural pattern that divides an application into three separate components: **Model**, **View**, and **Controller**. The main purpose of this pattern is to separate the application's data, user interface, and control logic so that each part has its own responsibility. This makes the code more organized and easier to understand.
+
+The **Model** is responsible for handling the application's data and business logic. It manages the data, performs necessary processing, and communicates with the database whenever data needs to be stored, updated, or retrieved. The Model does not directly interact with the user interface.
+
+The **View** is the part of the application that users can see and interact with. It displays information received from the Model and presents it in a user-friendly way. The View only focuses on showing data and does not contain business logic.
+
+The **Controller** acts as a bridge between the Model and the View. It receives user requests from the View, processes those requests, communicates with the Model to perform the required operations, and then updates the View with the appropriate information.
+
+By separating these responsibilities, the MVC pattern makes applications easier to develop, maintain, and update. Since each component has a specific role, changes in one part usually have little impact on the others, making the code more organized and manageable.
+
+
 ## Short Practical MVC Example
 
 ### Process Description
