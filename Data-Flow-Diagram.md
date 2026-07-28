@@ -8,7 +8,8 @@ The Level 0 Data Flow Diagram (DFD) illustrates the overall data flow between th
 
 ## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
 
-![RFID Attendance System – Level 2 DFD (Process 4.0) By JS](DFD/RFID_Attendance_System%20–%20Level_2_DFD_Process4.0_ByJS%20.jpeg)
+<img width="1772" height="2210" alt="Level2_DFD-Process_4 0By_JS" src="https://github.com/user-attachments/assets/5300eeda-0411-4ce3-a21c-428b06923e40" />
+
 
 ## Level 2 DFD Explanation (Process 4.0 -Record and Validate Attendance)
 
