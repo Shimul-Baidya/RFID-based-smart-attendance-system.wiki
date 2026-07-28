@@ -13,15 +13,14 @@
 
 # Decisions
 
-- The documentation tool and coding standards will be finalized during tomorrow's class.
-- The architectural design will be selected and finalized during tomorrow's class.
+- The documentation tool and coding standards will be merged.
+- The architectural design selection is postponed for next meeting.
 - Each team member must complete at least **five user stories** following the format provided in the **"user story"** channel.
 
 ---
 
 # Action Items
 
-- Functional and non-functional requirements will be organized and assigned through Trello.
 - The project flow diagram and Data Flow Diagram (DFD) will be reviewed and revised.
 - The user stories will be refined to improve completeness and alignment with the project requirements.
 
