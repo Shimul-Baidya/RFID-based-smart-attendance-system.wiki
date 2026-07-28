@@ -39,10 +39,10 @@ This section shows the attendance closed user interface of the RFID-based smart 
 ![Attendance Closed User Interface](Images/zakia/Attendance_Closed_UI.jpg)
 
 ### 4.3 Manual Attendance Correction And Comments
+<img width="1508" height="1321" alt="UI_Attendance_Correction_And_Comments" src="https://github.com/user-attachments/assets/80305d38-1805-424e-9793-5ddbc5bbc0fa" />
+<img width="1488" height="1070" alt="UI_manual-attendance-correction-1" src="https://github.com/user-attachments/assets/bcea2730-0c68-41ed-b7b0-d13fa27e813a" />
+<img width="1488" height="1070" alt="Pop_UP_manual-attendance-correction" src="https://github.com/user-attachments/assets/e155c5c4-88de-487c-8629-0f7a8db62fb7" />
 
-![Correction and Comments](joyoshree/UI_Attendance_Correction_And_Comments.jpeg)
-![Correction and Comments UI](joyoshree/UI_manual-attendance-correction-1.png)
-![Correction and Comments Pop up](joyoshree/Poop_UP_manual-attendance-correction.png)
 
 ### 4.4 Attendance Analytics
 
