@@ -18,11 +18,11 @@ A student taps their RFID card on the RFID reader before entering the classroom.
 
 1. **User Interaction & Controller:** The RFID UID captured by the reader is sent to the `AttendanceController`.
 2. **Business Logic & Model Processing:** The controller forwards the request to the `AttendanceModel`, which performs the following tasks:
-   * Validates the RFID card.
-   * Retrieves the student's information from the database.
-   * Verifies the student's class schedule.
-   * Checks for duplicate attendance records for the current session.
-   * Saves the attendance record in the database if all validation steps pass.
+   - Validates the RFID card.
+   - Retrieves the student's information from the database.
+   - Verifies the student's class schedule.
+   - Checks for duplicate attendance records for the current session.
+   - Saves the attendance record in the database if all validation steps pass.
 3. **Response & View:** Once processing completes, the `AttendanceView` displays either **"Attendance Recorded Successfully"** or an appropriate error message if any validation fails.
 
 ## Reason for Selecting MVC Architecture
