@@ -8,7 +8,7 @@ The Level 0 Data Flow Diagram (DFD) illustrates the overall data flow between th
 
 ## Level 2 Data Flow Diagram (Process 4.0 -Record and Validate Attendance)
 
-<img width="1772" height="2210" alt="Level2_DFD-Process_4 0By_JS" src="https://github.com/user-attachments/assets/5300eeda-0411-4ce3-a21c-428b06923e40" />
+<img width="1200" height="1497" alt="Level2_DFD-Process_4 0By_JS" src="https://github.com/user-attachments/assets/5300eeda-0411-4ce3-a21c-428b06923e40" />
 
 
 ## Level 2 DFD Explanation (Process 4.0 -Record and Validate Attendance)
