@@ -68,6 +68,11 @@ This section shows the attendance closed user interface of the RFID-based smart 
 #### 4.7.2 Assign RFID
 ![Assign RFID](Images/ahad/assignRFID.png)
 
+#### 4.8 Login Page
+<img width="1440" height="1024" alt="Login Page" src="https://github.com/user-attachments/assets/e8d22817-b2fb-4185-81ed-cb60f39153ef" />
+ge
+
+
 ## 5. Usage
 
 The RFID Attendance Management System helps teachers and students complete attendance faster and more accurately.
