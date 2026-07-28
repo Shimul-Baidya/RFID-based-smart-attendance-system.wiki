@@ -1,4 +1,7 @@
 # Welcome to the RFID-based Smart Attendance System Wiki!
+
+<img width="1402" height="1122" alt="RFID_Front Page Image by JS" src="https://github.com/user-attachments/assets/b28e0afb-fac2-447a-858f-1258bd6da9ce" />
+
 ## 1. Team and Team Details
 
 ### 1.1 Team Name: Team_Zero_Six
