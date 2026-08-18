@@ -42,3 +42,21 @@ pytest
 6. If all tests pass, pytest will show the tests as passed. Otherwise, it will show the failed test and error details.
 
 ---
+
+Suppose we have a function that checks whether an RFID card belongs to a registered student:
+```python
+def is_registered_card(card_id, registered_cards):
+    return card_id in registered_cards
+```
+The pytest unit test can be:
+```python
+def test_registered_card():
+    registered_cards = ["RFID001", "RFID002", "RFID003"]
+
+    result = is_registered_card("RFID001", registered_cards)
+
+    assert result is True
+```
+## References
+
+1. pytest Documentation — [Get Started with pytest](https://docs.pytest.org/en/latest/getting-started.html)
