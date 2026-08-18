@@ -1,6 +1,6 @@
 ## 1. Date Time and Platform
 
-`17-August-2026` `12:00pm` `Room 302, CSE`
+`14-August-2026` `12:00pm` `Room 302, CSE`
 
 ## 2. Meeting Chair and Note Taker
 
