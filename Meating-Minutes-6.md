@@ -33,7 +33,6 @@ The project features were distributed among the team members. The following feat
 ## Next Meeting
 
 **Agenda:**
-
 - Review the progress of Sprint 1.
 - Discuss problems or blockers faced by team members.
 - Review the implementation of the assigned features.
