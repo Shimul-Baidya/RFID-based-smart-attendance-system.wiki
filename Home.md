@@ -49,11 +49,11 @@ This section shows the attendance closed user interface of the RFID-based smart 
 
 ### 4.4 Attendance Analytics
 
-![Analytics](attendance_analytics.jpeg)
+![Analytics](attendance_analytics.png)
 
 ### 4.5 Attendance History
 
-![History](attendance_history.jpeg)
+![History](attendance_history_wireframe.png)
 
 ### 4.6 System Log (for Super Admin and Teachers)
 
