@@ -6,7 +6,7 @@
 
 25 August 2026, 10:00 PM, Discord
 
-## Updates Documented For
+## Attendes
 
 Md. Ahad Siddiki (MAS), Arpita Roy (AR), Zakia Binta Syeed (ZBS), and Joyoshree Saha (JS)
 
@@ -147,7 +147,8 @@ Joyoshree Saha (JS)
 
 - Finalize database, model, AttendanceSession, and authentication contracts.
 - Follow the agreed flow: update tests, implement a small part, run tests, commit, push, and post a Scrum update.
-- Joyoshree will begin with schema tests and will report a commit only after the tested increment exists.
+- Scrum 2 Update meeting
+
 
 ## Record Scope
 
