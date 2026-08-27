@@ -113,6 +113,37 @@ Arpita Roy (AR)
 **Reported Toggl time:** Not reported
 
 ---
+### Md. Ahad Siddiki
+
+**Assigned Feature:** Student Profile and RFID Assignment
+
+**Completed / Progress:**
+
+- Created the initial `Student` SQLAlchemy model in `app/models/student_model.py`.
+- Added basic Student fields such as `id`, `student_number`, `full_name`, `email`, and `status`.
+- Created the initial `RFIDCard` SQLAlchemy model in `app/models/rfid_model.py`.
+- Added basic RFID fields such as `id`, `uid`, `student_id`, and `status`.
+- Added a foreign-key relationship from `RFIDCard.student_id` to `Student.id`.
+- Planned to use manually entered RFID UIDs until the physical scanner is available.
+- The models were still incomplete and had not yet been tested with PostgreSQL.
+
+**Planned Next:**
+
+- Connect the SQLAlchemy models to PostgreSQL.
+- Finalize the remaining Student and RFID fields.
+- Implement the student-profile creation endpoint.
+- Implement the RFID-assignment and RFID-lookup endpoints.
+- Add duplicate validation and unit tests.
+- Document the feature using Sphinx.
+
+**Challenges / Blockers:** The PostgreSQL database and schema were available, but integration with the SQLAlchemy models was still in progress.
+
+**Status:** In progress; basic model coding completed, but database integration, endpoints, and tests remained incomplete.
+
+**Reported Toggl time:** 2h 37min
+
+---
+
 
 ## Summary of Impediments
 - Authentication integration remains pending for the dashboard feature.
