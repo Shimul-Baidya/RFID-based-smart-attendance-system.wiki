@@ -143,7 +143,34 @@ Arpita Roy (AR)
 **Reported Toggl time:** 2h 37min
 
 ---
+### Jemima Rahman
 
+**Assigned Feature:** Attendance Confirmation Notification
+
+**Completed / Progress:**
+
+* Implemented the AttendanceNotification data model.
+* Implemented the notification request/response schemas (NotificationCreate, NotificationResponse).
+* Committed and pushed 3 tested increments separately (model, then schema, exceptions).
+* Followed PEP 8 and added docstrings.
+* Opened Pull Request #1 (ready to merge, no conflicts with base branch).
+
+**Planned Next:**
+
+Implement the notification service layer (currently drafted locally with a temporary in-memory store).
+Implement the notification router/endpoint for the student dashboard.
+Add custom exceptions for duplicate/failed notifications.
+Commit and push the next small increments once ready.
+
+**Challenges / Blockers:** The service and model can't yet connect to a real database because the shared app/database (Base) setup is still pending. The model is written to plug in cleanly once that's ready — Base inheritance will be updated and the in-memory store swapped for the real repository layer at that point.
+
+**Status:** In progress
+
+**Branch:** attendance-confirmation-notification-by-Jemima
+
+**Commit:** feat(notification): add AttendanceNotification model, exceptions and schemas
+
+**Reported Toggl time:** Not reported
 
 ## Summary of Impediments
 - Authentication integration remains pending for the dashboard feature.
