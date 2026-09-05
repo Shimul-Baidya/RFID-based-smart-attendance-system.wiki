@@ -189,6 +189,52 @@ No major blocker was reported. However, several team features are waiting for th
 **authentication_by_shimul**
 
 ---
+## Md. Ahad Siddiki
+
+**Assigned Feature:** Student Profile and RFID Assignment
+
+### Completed / Progress
+
+- Connected SQLAlchemy models to PostgreSQL via the database engine and session dependency in `app/database.py`, wired through FastAPI's `get_db`.
+- Finalized the Student and RFIDCard fields in `student_model.py` and `rfid_model.py`, including:
+  - Foreign-key relationship between Student and RFIDCard.
+  - Unique constraints on `registration_number`, email, and RFID `uid`.
+
+- Implemented the student-profile creation endpoint:
+  - `POST /students`
+  - Backed by `StudentRFIDService`.
+- Implemented the RFID-assignment endpoint: `POST /students/{id}/rfid`
+- Implemented the RFID-lookup endpoint: `GET /students/by-rfid/{uid}`
+- Added student search: `GET /students/search`
+- Added single-student lookup: `GET /students/{id}`
+- Added duplicate validation in the service layer:
+  - Rejects conflicting rolls, registration numbers, or emails with HTTP `409`.
+  - Blocks duplicate or already-in-use RFID UIDs.
+  - Allows RFID assignment only to active students who do not already have an active card.
+- Added a unit test for student-profile validation in `tests/test_student_profile.py`.
+- Documented the feature using Sphinx with the documentation source added under `docs/`.
+
+### Planned Next
+
+- Expand unit test coverage to the service layer, including:
+  - Duplicate detection.
+  - RFID assignment conflicts.
+  - RFID lookup.
+- Integrate the actual RFID reader/scanner when the physical hardware becomes available, replacing the currently simulated UIDs.
+- Add CI to automatically run tests and lint checks on pushed branches.
+
+### Challenges / Blockers
+
+- **None blocking.**
+- The remaining RFID hardware integration work cannot begin until the physical scanner is provided, so UIDs are currently being simulated.
+
+### Status
+
+**In Progress**
+
+The complete student-profile and RFID API workflow, including validation, tests, and documentation, has been implemented. **No blocking issues remain.**
+
+---
 
 ## Jemima Rahman
 
